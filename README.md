@@ -64,6 +64,8 @@ A GIF of the appointment process and overall view:
 
 ![OPD_preview](appointment.gif)
 
+## Future Improvements 📈:
+
 
  
 
