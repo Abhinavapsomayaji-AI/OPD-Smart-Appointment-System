@@ -77,7 +77,11 @@ if sidebar_choice == "Patient Portal":
 
         st.subheader("Medical Background")
         complaint = st.text_area("Chief Complaint (Why are you visiting today?)", value=def_complaint, placeholder="e.g. Severe headache for 2 days...")
-        conditions = st.multiselect("Pre-existing Conditions", ["Diabetes", "Hypertension", "Asthma"], default=def_conditions)
+        conditions = st.multiselect(
+            "Pre-existing Conditions", 
+            ["Diabetes", "Hypertension", "Asthma", "High Cholesterol", "Arthritis", "Osteoporosis",  "Epilepsy", "Migraines", "Thyroid Disorders", "None"], 
+            default=def_conditions
+)
         surgeries = st.text_input("Past Surgeries / Major Illnesses", value=def_surgeries)
         
         submitted = st.form_submit_button("Confirm Appointment")
