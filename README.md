@@ -70,6 +70,8 @@ My main goal for the future of this project is to make the appointment system co
 
 **Automated/Initial AI Diagnosis:** </br> Of course the section to select the prefered doctor doesn't help much as the patient themself might not know the complete problem they are facing and if they select the wrong specialist it may lead to more delays transferring them to the proper specialist. So I would like to add a feature where, when the patient enters the issue they are facing and fills in details like past surgeries an AI model automatically diagnoses the problem and if it is very small problem it gives general wellness/self-care guidance and if a doctor appointment is required then it automatically assigns the doctor and gives the time-slots which the patient can choose from. 
 
+**Improving User Interface:** </br> Improving the overall experince of the user while using the app. Adding things like AI voice assistants, Audio assitants and also instrutions/important things to remember or take before visting the consultant.  
+
 
 
 
