@@ -79,8 +79,8 @@ My main goal for the future of this project is to make the appointment system co
    ```bash
    git clone https://github.com/Abhinavapsomayaji-AI/OPD-Smart-Appointment-System.git
    cd OPD-Smart-Appointment-System
- pip install streamlit pandas
-streamlit run appointment_app.py
+   pip install streamlit pandas
+   streamlit run appointment_app.py
 
 
 
