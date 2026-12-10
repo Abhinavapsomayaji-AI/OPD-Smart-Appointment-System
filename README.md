@@ -73,6 +73,17 @@ My main goal for the future of this project is to make the appointment system co
 **Improving User Interface:** </br> Improving the overall experience of the user while using the app. Adding things like AI voice assistants, Audio assistants and also instructions/important things to remember or take before visiting the consultant.  
 
 
+## How to Run Locally 💻:
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Abhinavapsomayaji-AI/OPD-Smart-Appointment-System.git
+   cd OPD-Smart-Appointment-System
+ pip install streamlit pandas
+streamlit run appointment_app.py
+
+
+
 
 
  
