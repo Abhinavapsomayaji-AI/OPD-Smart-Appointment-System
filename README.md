@@ -2,7 +2,7 @@
 
 ## Inspiration✨: 
 
-I got this idea because my father is a doctor and sometimes his OP appointments are overlapping with his surgeries, his free time, etc. Then later I also realized that most of the doctors and patients face this problem of not proper communication or coordination between the doctor and the patient. So, I have decided to make a system where there will be a proper coordinated communication between a doctor and the patient. I want to create an app where it acts as a platform for the whole hospital or a department where the app would know the doctors' every day schedule but for now I made a small website using streamlit. When I have enough resources I will try to make and app for this.   
+I got this idea because my father is a doctor and sometimes his OP appointments are overlapping with his surgeries, his free time, etc. Then later I also realized that most of the doctors and patients face this problem of not proper communication or coordination between the doctor and the patient. So, I have decided to make a system where there will be a proper coordinated communication between a doctor and the patient. I want to create an app where it acts as a platform for the whole hospital or a department where the app would know the doctors' every day schedule but for now I made a small website using streamlit. When I have enough resources I will try to make an app for this.   
 
 ## Tech Stack⚒️:
 
@@ -68,9 +68,9 @@ A GIF of the appointment process and overall view:
 
 My main goal for the future of this project is to make the appointment system convenient enough that patients can just walk into the clinic or the hospital without needing to meet any front-desk personnel, and directly get their consultation done. At the same time make sure doctors won't have to constantly check schedules or manually postpone appointments. As the current model is too basic, here are a few improvements I have in mind: 
 
-**Automated Symptom Triage and Specialist Routing** </br> Of course the section to select the prefered doctor doesn't help much as the patient themself might not know the complete problem they are facing and if they select the wrong specialist it may lead to more delays transferring them to the proper specialist. So I would like to add a feature where, when the patient enters the issue they are facing and fills in details like past surgeries an AI model automatically diagnoses the problem and if it is very small problem it gives general wellness/self-care guidance and if a doctor appointment is required then it automatically assigns the doctor and gives the time-slots which the patient can choose from. 
+**Automated Symptom Triage and Specialist Routing** </br> Of course the section to select the preferred doctor doesn't help much as the patient themself might not know the complete problem they are facing and if they select the wrong specialist it may lead to more delays transferring them to the proper specialist. So I would like to add a feature where, when the patient enters the issue they are facing and fills in details like past surgeries an AI model automatically diagnoses the problem and if it is very small problem it gives general wellness/self-care guidance and if a doctor appointment is required then it automatically assigns the doctor and gives the time-slots which the patient can choose from. 
 
-**Improving User Interface:** </br> Improving the overall experince of the user while using the app. Adding things like AI voice assistants, Audio assitants and also instrutions/important things to remember or take before visting the consultant.  
+**Improving User Interface:** </br> Improving the overall experience of the user while using the app. Adding things like AI voice assistants, Audio assistants and also instructions/important things to remember or take before visiting the consultant.  
 
 
 
