@@ -75,7 +75,7 @@ My main goal for the future of this project is to make the appointment system co
 
 ## How to Run Locally 💻:
 
-1. **Clone the repository:**
+    
    ```bash
    git clone https://github.com/Abhinavapsomayaji-AI/OPD-Smart-Appointment-System.git
    cd OPD-Smart-Appointment-System
